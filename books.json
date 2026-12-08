@@ -75,9 +75,10 @@
     "question": "Что любит Снегурочка?",
     "film": "«Снегурка» (1969)",
     "film_url": "https://wink.ru/movies/snegurka-year-1969",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A1%D0%BD%D0%B5%D0%B3%D1%83%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785926818656",
     "read_title": "Читать бесплатно",
-    "read_url": "https://skazki.irlc.msu.ru/russkie-narodnyie-skazki/snegurochka"
+    "read_url": "https://skazki.irlc.msu.ru/russkie-narodnyie-skazki/snegurochka",
+    "cover_url": "https://rech-deti.ru/upload/iblock/29b/29b3f8f7cfc8addc874226de44533c5e.jpg"
   },
   {
     "title": "Дед Мороз и Серый Волк",
@@ -86,10 +87,12 @@
     "story": "Пока Дед Мороз готовит подарки, Серый Волк задумывает украсть зайчат. Зайцы и их друзья пускаются на поиски: важно успеть, чтобы все вернулись к ёлке.",
     "question": "Как друзья могут помочь зайчатам?",
     "film": "«Дед Мороз и Серый Волк» (1978)",
-    "film_url": "https://www.culture.ru/live/movies/8241/ded-moroz-i-seryi-volk",
+    "film_url": "https://rutube.ru/video/41d5f70a21a09e8c90f604a8c0f1634f/",
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%20%D0%B8%20%D0%A1%D0%B5%D1%80%D1%8B%D0%B9%20%D0%92%D0%BE%D0%BB%D0%BA%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
     "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://staroeradio.ru/audio/3320"
+    "read_url": "https://staroeradio.ru/audio/3320",
+    "cover_url": "https://images.restream-media.net/images/c6tnudjir4sslltrqkg0.jpg",
+    "illustration_kind": "film"
   },
   {
     "title": "Морозко",
@@ -98,11 +101,12 @@
     "story": "Мачеха отправляет падчерицу в зимний лес. Там девочка встречает Морозко. Несмотря на холод, она отвечает ему ласково, и он помогает ей вернуться домой. Та же встреча ждёт и мачехину дочку, но ведёт себя она совсем иначе.",
     "question": "Что тебе понравилось в том, как девочка разговаривала с Морозко?",
     "film": "«Морозко» (1964) · фильм-сказка Александра Роу",
-    "film_url": "https://www.culture.ru/live/movies/784/morozko",
+    "film_url": "https://rutube.ru/video/15c3b499bbd1dec49ab415f491893615/",
     "film_kind": "film",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%90%D0%A1%D0%A2",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785389133785",
     "read_title": "Читать бесплатно",
-    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_(%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2)/%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE"
+    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_(%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2)/%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE",
+    "cover_url": "https://cdn.azbooka.ru/cv/w1100/88e3625d-b56d-451c-a6eb-3240123214b3.jpg"
   },
   {
     "title": "Зимняя сказка",
@@ -112,9 +116,10 @@
     "question": "Что можно сделать для друга, если он заболел?",
     "film": "«Зимняя сказка» (1981), ТО «Экран» · 9 минут",
     "film_url": "https://ok.ru/video/7038617850112",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%BD%D1%8F%D1%8F%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%20%D0%9A%D0%BE%D0%B7%D0%BB%D0%BE%D0%B2%20%D0%81%D0%B6%D0%B8%D0%BA%20%D0%B8%20%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B6%D0%BE%D0%BD%D0%BE%D0%BA",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785389118201",
     "read_title": "Читать сказку бесплатно",
-    "read_url": "https://m1r.ru/skazki/4750-zimnjaja-skazka.html"
+    "read_url": "https://m1r.ru/skazki/4750-zimnjaja-skazka.html",
+    "cover_url": "https://cdn.azbooka.ru/cv/w1100/519d6534-ae39-4fa2-802d-4f16abafbbeb.jpg"
   },
   {
     "title": "Варежка",
@@ -123,10 +128,11 @@
     "story": "Девочка очень хочет щенка. Пока завести собаку нельзя, она гуляет с красной варежкой, будто та живая. И однажды самая обыкновенная варежка превращается в маленького друга.",
     "question": "Как бы ты назвал щенка?",
     "film": "«Варежка» (1967)",
-    "film_url": "https://wink.ru/movies/varezhka-year-1967",
+    "film_url": "https://rutube.ru/video/0ee7d5de4a82e9e61cd9aab340829102/",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171726232",
     "read_title": "Читать бесплатный отрывок",
-    "read_url": "https://www.chitai-gorod.ru/product/varezka-3120275"
+    "read_url": "https://www.chitai-gorod.ru/product/varezka-3120275",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000887854/COVER/cover1__w340.jpg"
   },
   {
     "title": "Зимовье зверей",
@@ -136,9 +142,10 @@
     "question": "Как согреть лесных зверей?",
     "film": "«Зимовье зверей» (1981)",
     "film_url": "https://ok.ru/video/3087321008695",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785389114166",
     "read_title": "Читать бесплатно",
-    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_(%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2)/%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D1%8C%D0%B5_%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9"
+    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_(%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2)/%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D1%8C%D0%B5_%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9",
+    "cover_url": "https://cdn.azbooka.ru/cv/w1100/8d2cdcba-e907-4033-92b1-6dee39e5adf6.jpg"
   },
   {
     "title": "Когда зажигаются ёлки",
@@ -147,10 +154,11 @@
     "story": "Дед Мороз спешит на ёлку с подарками, а игрушечные зайчик и медвежонок выпадают из мешка. Им нужно самим отыскать дорогу к детям и успеть к празднику.",
     "question": "Как ты думаешь, кто поможет игрушкам добраться до ёлки?",
     "film": "«Когда зажигаются ёлки» (1950)",
-    "film_url": "https://wink.ru/movies/kogda-zazhigayutsya-elki-year-1950",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B6%D0%B8%D0%B3%D0%B0%D1%8E%D1%82%D1%81%D1%8F%20%D1%91%D0%BB%D0%BA%D0%B8%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "film_url": "https://rutube.ru/video/de7c0c3f4d6f6c6a05748639073889af/",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171129767",
     "read_title": "Посмотреть развороты",
-    "read_url": "https://mnogoknig.com/ru/products/1690771/kogda-zazigaiutsia-elki"
+    "read_url": "https://mnogoknig.com/ru/products/1690771/kogda-zazigaiutsia-elki",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000841196/COVER/cover1__w340.jpg"
   },
   {
     "title": "Холодное сердце. Графический роман",
@@ -162,7 +170,8 @@
     "film_url": "https://www.disneyplus.com/browse/entity-04c97b72-504b-47f2-9c6f-fe13d9aea82f",
     "ozon_url": "https://www.ozon.ru/search/?text=9785041679453",
     "read_title": "Читать бесплатный отрывок",
-    "read_url": "https://eksmo.ru/book/kholodnoe-serdtse-graficheskiy-roman-ITD1275392/"
+    "read_url": "https://eksmo.ru/book/kholodnoe-serdtse-graficheskiy-roman-ITD1275392/",
+    "cover_url": "https://cdn.eksmo.ru/v2/ITD000000001275392/COVER/cover1__w820.jpg"
   },
   {
     "title": "Умка. Сказка с песенкой",
@@ -171,10 +180,11 @@
     "story": "Белый медвежонок Умка живёт с мамой среди снегов и льдин. Однажды он знакомится с мальчиком. У них разные дома и привычки, но они быстро находят общий язык.",
     "question": "Как бы ты познакомился с Умкой?",
     "film": "«Умка» (1969)",
-    "film_url": "https://wink.ru/movies/umka-year-1969",
+    "film_url": "https://rutube.ru/video/69dceb25567bbc920e272c2cc85fbeb0/",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171546724",
     "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://staroeradio.ru/audio/19707"
+    "read_url": "https://staroeradio.ru/audio/19707",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000871149/COVER/cover1__w340.jpg"
   },
   {
     "title": "Снежная королева",
@@ -183,10 +193,11 @@
     "story": "Герда отправляется на поиски Кая, которого увезла Снежная королева.",
     "question": "Что помогает Герде не сдаваться?",
     "film": "«Снежная королева» (1957) · для семейного просмотра",
-    "film_url": "https://www.culture.ru/live/movies/759/snezhnaya-koroleva",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%20%D0%A5%D0%B0%D0%BD%D1%81%20%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%B5%D0%BD",
+    "film_url": "https://rutube.ru/video/60928711ffd046ab3a5cbe5fbc41b837/",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785041861087",
     "read_title": "Читать бесплатно",
-    "read_url": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0_(%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%B5%D0%BD;_%D0%93%D0%B0%D0%BD%D0%B7%D0%B5%D0%BD)/%D0%A1%D0%A1_1889_(%D0%92%D0%A2:%D0%81)"
+    "read_url": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0_(%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%B5%D0%BD;_%D0%93%D0%B0%D0%BD%D0%B7%D0%B5%D0%BD)/%D0%A1%D0%A1_1889_(%D0%92%D0%A2:%D0%81)",
+    "cover_url": "https://cdn.eksmo.ru/v2/ITD000000001338178/COVER/cover1__w820.jpg"
   },
   {
     "title": "Двенадцать месяцев",
@@ -195,10 +206,11 @@
     "story": "Девочка должна найти подснежники среди зимы и встречает двенадцать месяцев.",
     "question": "Какой месяц твой любимый?",
     "film": "«Двенадцать месяцев» (1956) · для семейного просмотра",
-    "film_url": "https://www.culture.ru/live/movies/8223/dvenadcat-mesyacev",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%20%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA",
+    "film_url": "https://rutube.ru/video/023f43a79d02d45c71193d2678b59187/",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171150419",
     "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://staroeradio.ru/audio/3230"
+    "read_url": "https://staroeradio.ru/audio/3230",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000843363/COVER/cover1__w340.jpg"
   },
   {
     "title": "Маленький принц",
@@ -221,9 +233,10 @@
     "question": "Что помогло бы Скруджу сделать праздник добрее?",
     "film": "«Рождественская история Микки» (1983) · короткая версия по Диккенсу, есть привидения; Disney+",
     "film_url": "https://www.disneyplus.com/browse/entity-fbac23ec-6c2e-43f5-9250-51e64745324d",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%81%D0%BD%D1%8C%20%D0%A7%D0%B0%D1%80%D0%BB%D1%8C%D0%B7%20%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81%20%D0%AF%D0%BA%D0%BE%D0%BF%D0%BE%20%D0%91%D1%80%D1%83%D0%BD%D0%BE",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171511814",
     "read_title": "Читать бесплатно",
-    "read_url": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%81%D0%BD%D1%8C_%D0%B2_%D0%BF%D1%80%D0%BE%D0%B7%D0%B5_(%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81;_%D0%9F%D1%83%D1%88%D0%B5%D1%88%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2)"
+    "read_url": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%81%D0%BD%D1%8C_%D0%B2_%D0%BF%D1%80%D0%BE%D0%B7%D0%B5_(%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81;_%D0%9F%D1%83%D1%88%D0%B5%D1%88%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2)",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000867520/COVER/cover1__w340.jpg"
   },
   {
     "title": "Ёлка",
@@ -233,9 +246,10 @@
     "question": "Кто поможет снеговику?",
     "film": "«Снеговик-почтовик» (1955)",
     "film_url": "https://wink.ru/movies/snegovik-pochtovik-year-1955",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%81%D0%BB%D0%BA%D0%B0%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171176280",
     "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://audioskazki-online.ru/russkie-audioskazki/suteev-vladimir/jolka"
+    "read_url": "https://audioskazki-online.ru/russkie-audioskazki/suteev-vladimir/jolka",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000846019/COVER/cover1__w340.jpg"
   },
   {
     "title": "Мешок яблок",
@@ -251,7 +265,8 @@
     "bonus_book_title": "Книга Сергея Иванова «Маловато будет»",
     "bonus_book_url": "https://www.ozon.ru/search/?text=9785171630874",
     "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://deti-online.com/audioskazki/skazki-suteeva-mp3/meshok-yablok/"
+    "read_url": "https://deti-online.com/audioskazki/skazki-suteeva-mp3/meshok-yablok/",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000890086/COVER/cover1__w340.jpg"
   },
   {
     "title": "Ночь перед Рождеством",
@@ -262,11 +277,12 @@
     "film": "«Вечера на хуторе близ Диканьки» (1961) · фильм-сказка Александра Роу",
     "film_url": "https://www.youtube.com/watch?v=YrsqKUD3Be8",
     "film_kind": "film",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785041795764",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785389229358",
     "bonus_title": "Рисованная версия: «Ночь перед Рождеством» (1951)",
     "bonus_url": "https://www.ivi.tv/watch/3262",
     "read_title": "Читать бесплатно",
-    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)"
+    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)",
+    "cover_url": "https://cdn.azbooka.ru/cv/w1100/ff6c3f2d-007d-4146-9d61-44a7c6c110d8.jpg"
   },
   {
     "title": "Золушка · «Жемчужные сказки»",
@@ -275,11 +291,12 @@
     "story": "Золушка живёт у мачехи и много работает. В фильме ей помогают три волшебных орешка: с их помощью она встречает принца и появляется на балу, где её никто не узнаёт. В книге можно прочитать чешскую сказку, по мотивам которой сняли фильм.",
     "question": "Что бы ты хотел найти в волшебном орешке?",
     "film": "«Три орешка для Золушки» (1973) · фильм-сказка по мотивам чешской «Золушки»",
-    "film_url": "https://rutube.ru/video/0521f1cfde6f92d826ae562cada6d536/",
+    "film_url": "https://rutube.ru/video/b053d4e75c77a11dc244df19b925d875/",
     "film_kind": "film",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171500689",
     "read_title": "Читать бесплатный отрывок",
-    "read_url": "https://books.yandex.ru/books/zhemchuzhnye-skazki-z6IdQvgh/read-online"
+    "read_url": "https://books.yandex.ru/books/zhemchuzhnye-skazki-z6IdQvgh/read-online",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000866386/COVER/cover1__w340.jpg"
   },
   {
     "title": "Дед Мороз и лето",
@@ -289,11 +306,12 @@
     "question": "Что бы ты показал Деду Морозу летом?",
     "film": "«Дед Мороз и лето» (1969)",
     "film_url": "https://www.culture.ru/live/movies/8219/ded-moroz-i-leto",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%20%D0%B8%20%D0%BB%D0%B5%D1%82%D0%BE%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9%20%D0%9B%D0%B8%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171830755",
     "bonus_title": "Ещё одна киносказка: «Волшебный портрет» (1997)",
     "bonus_url": "https://movix.ru/movies/volshebnyj-portret-1997-5987993",
     "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://staroeradio.ru/audio/3181"
+    "read_url": "https://staroeradio.ru/audio/3181",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000896277/COVER/cover1__w340.jpg"
   },
   {
     "title": "Три кота. Зимние каникулы",
@@ -307,6 +325,7 @@
     "bonus_title": "«Возвращение домой» · серия про дорогу к Новому году",
     "bonus_url": "https://www.youtube.com/watch?v=6TzB9rpcBTo",
     "read_title": "Читать бесплатный отрывок",
-    "read_url": "https://www.litres.ru/book/raznoe-4340152/tri-kota-zimnie-kanikuly-71732413/chitat-onlayn/"
+    "read_url": "https://www.litres.ru/book/raznoe-4340152/tri-kota-zimnie-kanikuly-71732413/chitat-onlayn/",
+    "cover_url": "https://cdn.eksmo.ru/v2/ITDA00000000054815/COVER/cover__w820.jpg"
   }
 ]
