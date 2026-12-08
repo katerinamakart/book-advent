@@ -9,7 +9,7 @@ logging.basicConfig(level=logging.INFO)
 ROOT=Path(__file__).parent
 BOOKS=json.loads((ROOT/'books.json').read_text(encoding='utf-8'))
 TZ=ZoneInfo('Europe/Moscow')
-SITE='https://katerinamakart.github.io/book-advent/'
+SITE='https://katerinamakart.github.io/book-advent/start.html'
 DB=sqlite3.connect(os.environ.get('DB_PATH',str(ROOT/'progress.sqlite3')))
 DB.execute('CREATE TABLE IF NOT EXISTS progress(chat INTEGER PRIMARY KEY, day INTEGER NOT NULL, reminders INTEGER NOT NULL, last_date TEXT NOT NULL, mode TEXT NOT NULL)')
 DB.commit()
