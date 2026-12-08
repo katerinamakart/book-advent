@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime, time
 from zoneinfo import ZoneInfo
 from urllib.parse import quote
-from telegram import InlineKeyboardButton as B, InlineKeyboardMarkup as K, Update
+from telegram import InlineKeyboardButton as B, InlineKeyboardMarkup as K, Update, WebAppInfo
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
 logging.basicConfig(level=logging.INFO)
 ROOT=Path(__file__).parent
@@ -24,14 +24,14 @@ async def start(update:Update,ctx:ContextTypes.DEFAULT_TYPE):
     chat=update.effective_chat.id
     row=get(chat)
     if row:
-        await update.message.reply_text('🎄 С возвращением! Продолжим чтение?',reply_markup=keyboard((B('📖 Моё окошко',callback_data='open:'+str(row[0])),),(B('➡️ Следующее окошко',callback_data='next:'+str(row[0])),),(B('🔔 Настроить напоминания',callback_data='toggle'),)))
+        await update.message.reply_text('🎄 С возвращением! Продолжим чтение?',reply_markup=keyboard((B('📖 Моё окошко',web_app=WebAppInfo(url=SITE+'?day='+str(row[0]))),),(B('➡️ Следующее окошко',callback_data='next:'+str(row[0])),),(B('🔔 Настроить напоминания',callback_data='toggle'),)))
     else:
         await update.message.reply_text('Когда начнём? 🎄\n\n24 книжных окошка с 8 по 31 декабря. Каждый день — новая зимняя история, книга и идея для семейного просмотра.',reply_markup=keyboard((B('🚀 Начать сейчас',callback_data='start:free'),),(B('📅 Вместе со всеми',callback_data='start:calendar'),)))
 async def announce(ctx,chat,day,reminders,mode):
     if day<1:
         await ctx.bot.send_message(chat,'Первое окошко откроется 8 декабря. 🎄'); return
     b=BOOKS[day-1]
-    await ctx.bot.send_message(chat,f'🎄 Окошко {day} из 24\n\n{b["title"]}\n{b["author"]} · {b["age"]}\n\n{b["story"]}\n\n'+('Следующее напоминание — завтра в 11:00 по Москве.' if reminders and day<24 else 'Приятного семейного чтения!'),reply_markup=keyboard((B(f'📖 Открыть окошко {day}',callback_data=f'open:{day}'),),(B('➡️ Следующее окошко',callback_data=f'next:{day}'),),(B('🔕 Не напоминать' if reminders else '🔔 Напоминать',callback_data='toggle'),)))
+    await ctx.bot.send_message(chat,f'🎄 Окошко {day} из 24\n\n{b["title"]}\n{b["author"]} · {b["age"]}\n\n{b["story"]}\n\n'+('Следующее напоминание — завтра в 11:00 по Москве.' if reminders and day<24 else 'Приятного семейного чтения!'),reply_markup=keyboard((B(f'📖 Открыть окошко {day}',web_app=WebAppInfo(url=SITE+'?day='+str(day))),),(B('➡️ Следующее окошко',callback_data=f'next:{day}'),),(B('🔕 Не напоминать' if reminders else '🔔 Напоминать',callback_data='toggle'),)))
 async def opened(ctx,chat,day):
     if not 1<=day<=24: return
     b=BOOKS[day-1]
