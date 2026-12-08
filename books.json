@@ -321,19 +321,20 @@
     "bonus_url": "https://ok.ru/videoembed/1033593491890"
   },
   {
-    "title": "Дед Мороз и лето",
-    "author": "Василий Ливанов",
-    "age": "3+",
-    "story": "Дед Мороз мечтает узнать, каким бывает лето, и отправляется навстречу новому.",
-    "question": "Что бы ты показал Деду Морозу летом?",
-    "film": "«Дед Мороз и лето» (1969)",
-    "film_url": "https://www.culture.ru/live/movies/8219/ded-moroz-i-leto",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785171830755",
-    "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://staroeradio.ru/audio/3181",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000896277/COVER/cover1__w340.jpg",
-    "bonus_title": "На YouTube · «Союзмультфильм»",
-    "bonus_url": "https://www.youtube.com/watch?v=p_zql2gYbCM"
+    "title": "Госпожа Метелица",
+    "author": "Братья Гримм",
+    "age": "4+",
+    "story": "Девушка роняет веретено в колодец и попадает в волшебную страну. По дороге она вынимает хлеб из печи и стряхивает спелые яблоки. А у госпожи Метелицы взбивает перину так старательно, что на земле идёт снег. За доброту и труд Метелица щедро благодарит девушку.",
+    "question": "Что случается на земле, когда у госпожи Метелицы летят перья из перины?",
+    "film": "«Госпожа Метелица» (1963) · фильм-сказка с советским дубляжом · 56 минут",
+    "film_url": "https://ok.ru/videoembed/228347022039",
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171607289",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000877312/COVER/cover1__w340.jpg",
+    "film_kind": "film",
+    "read_title": "Читать сказку бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B6%D0%B0_%D0%9C%D0%B5%D1%82%D0%B5%D0%BB%D0%B8%D1%86%D0%B0_%28%D0%93%D1%80%D0%B8%D0%BC%D0%BC%29/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F_2",
+    "film_backup_url": "https://www.youtube.com/watch?v=7jHxTxKLKAs",
+    "film_backup_title": "Тот же фильм на YouTube"
   },
   {
     "title": "Три кота. Зимние каникулы",
