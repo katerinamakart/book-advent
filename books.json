@@ -56,7 +56,9 @@
     "question": "Куда бы ты полетел со снеговиком?",
     "film": "«Снеговик» (1982) · мультфильм почти без слов",
     "film_url": "https://www.youtube.com/watch?v=gBe1bLpjriw",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785950014666"
+    "ozon_url": "https://www.ozon.ru/search/?text=9785950014666",
+    "read_title": "Посмотреть развороты",
+    "read_url": "https://www.penguinrandomhouse.com/books/18248/the-snowman-by-raymond-briggs/"
   },
   {
     "title": "Снегурочка",
@@ -78,7 +80,9 @@
     "question": "Как друзья могут помочь зайчатам?",
     "film": "«Дед Мороз и Серый Волк» (1978)",
     "film_url": "https://www.culture.ru/live/movies/8241/ded-moroz-i-seryi-volk",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%20%D0%B8%20%D0%A1%D0%B5%D1%80%D1%8B%D0%B9%20%D0%92%D0%BE%D0%BB%D0%BA%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%20%D0%B8%20%D0%A1%D0%B5%D1%80%D1%8B%D0%B9%20%D0%92%D0%BE%D0%BB%D0%BA%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://staroeradio.ru/audio/3320"
   },
   {
     "title": "Морозко",
@@ -101,7 +105,9 @@
     "question": "Как помириться с другом?",
     "film": "«Зима в Простоквашино» (1984)",
     "film_url": "https://www.youtube.com/watch?v=Y4UB1FWKjic",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%B0%20%D0%B2%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B2%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%20%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4%20%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%B0%20%D0%B2%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B2%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%20%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4%20%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://deti-online.com/audioskazki/uspenskiy-mp3/zima-v-prostokvashino/"
   },
   {
     "title": "Варежка",
@@ -111,7 +117,9 @@
     "question": "Как бы ты назвал щенка?",
     "film": "«Варежка» (1967)",
     "film_url": "https://wink.ru/movies/varezhka-year-1967",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785171726232"
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171726232",
+    "read_title": "Читать бесплатный отрывок",
+    "read_url": "https://www.chitai-gorod.ru/product/varezka-3120275"
   },
   {
     "title": "Зимовье зверей",
@@ -133,7 +141,9 @@
     "question": "Как ты думаешь, кто поможет игрушкам добраться до ёлки?",
     "film": "«Когда зажигаются ёлки» (1950)",
     "film_url": "https://wink.ru/movies/kogda-zazhigayutsya-elki-year-1950",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B6%D0%B8%D0%B3%D0%B0%D1%8E%D1%82%D1%81%D1%8F%20%D1%91%D0%BB%D0%BA%D0%B8%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B6%D0%B8%D0%B3%D0%B0%D1%8E%D1%82%D1%81%D1%8F%20%D1%91%D0%BB%D0%BA%D0%B8%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "read_title": "Посмотреть развороты",
+    "read_url": "https://mnogoknig.com/ru/products/1690771/kogda-zazigaiutsia-elki"
   },
   {
     "title": "Холодное сердце. Графический роман",
@@ -143,7 +153,9 @@
     "question": "Что помогает Анне не сдаваться в дороге?",
     "film": "«Холодное сердце» (2013) · Disney+; доступ зависит от страны",
     "film_url": "https://www.disneyplus.com/browse/entity-04c97b72-504b-47f2-9c6f-fe13d9aea82f",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785041679453"
+    "ozon_url": "https://www.ozon.ru/search/?text=9785041679453",
+    "read_title": "Читать бесплатный отрывок",
+    "read_url": "https://eksmo.ru/book/kholodnoe-serdtse-graficheskiy-roman-ITD1275392/"
   },
   {
     "title": "Умка. Сказка с песенкой",
@@ -153,7 +165,9 @@
     "question": "Как бы ты познакомился с Умкой?",
     "film": "«Умка» (1969)",
     "film_url": "https://wink.ru/movies/umka-year-1969",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785171546724"
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171546724",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://staroeradio.ru/audio/19707"
   },
   {
     "title": "Снежная королева",
@@ -175,7 +189,9 @@
     "question": "Какой месяц твой любимый?",
     "film": "«Двенадцать месяцев» (1956) · для семейного просмотра",
     "film_url": "https://www.culture.ru/live/movies/8223/dvenadcat-mesyacev",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%20%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%20%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://staroeradio.ru/audio/3230"
   },
   {
     "title": "Маленький принц",
@@ -210,7 +226,9 @@
     "question": "Кто поможет снеговику?",
     "film": "«Снеговик-почтовик» (1955)",
     "film_url": "https://wink.ru/movies/snegovik-pochtovik-year-1955",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%81%D0%BB%D0%BA%D0%B0%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%81%D0%BB%D0%BA%D0%B0%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%20%D0%A1%D1%83%D1%82%D0%B5%D0%B5%D0%B2",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://audioskazki-online.ru/russkie-audioskazki/suteev-vladimir/jolka"
   },
   {
     "title": "Мешок яблок",
@@ -224,7 +242,9 @@
     "bonus_title": "Для старших: «Падал прошлогодний снег» (1983)",
     "bonus_url": "https://www.youtube.com/watch?v=_JfKhSzevYM",
     "bonus_book_title": "Книга Сергея Иванова «Маловато будет»",
-    "bonus_book_url": "https://www.ozon.ru/search/?text=9785171630874"
+    "bonus_book_url": "https://www.ozon.ru/search/?text=9785171630874",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://deti-online.com/audioskazki/skazki-suteeva-mp3/meshok-yablok/"
   },
   {
     "title": "Ночь перед Рождеством",
@@ -250,7 +270,9 @@
     "film": "«Три орешка для Золушки» (1973) · фильм-сказка по мотивам чешской «Золушки»",
     "film_url": "https://rutube.ru/video/0521f1cfde6f92d826ae562cada6d536/",
     "film_kind": "film",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785171500689"
+    "ozon_url": "https://www.ozon.ru/search/?text=9785171500689",
+    "read_title": "Читать бесплатный отрывок",
+    "read_url": "https://books.yandex.ru/books/zhemchuzhnye-skazki-z6IdQvgh/read-online"
   },
   {
     "title": "Дед Мороз и лето",
@@ -262,7 +284,9 @@
     "film_url": "https://www.culture.ru/live/movies/8219/ded-moroz-i-leto",
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%94%D0%B5%D0%B4%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%20%D0%B8%20%D0%BB%D0%B5%D1%82%D0%BE%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9%20%D0%9B%D0%B8%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2",
     "bonus_title": "Ещё одна киносказка: «Волшебный портрет» (1997)",
-    "bonus_url": "https://movix.ru/movies/volshebnyj-portret-1997-5987993"
+    "bonus_url": "https://movix.ru/movies/volshebnyj-portret-1997-5987993",
+    "read_title": "Слушать аудиосказку бесплатно",
+    "read_url": "https://staroeradio.ru/audio/3181"
   },
   {
     "title": "Три кота. Зимние каникулы",
@@ -274,6 +298,8 @@
     "film_url": "https://premier.one/show/tri-kota-zimnie-kanikuly",
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%A2%D1%80%D0%B8%20%D0%BA%D0%BE%D1%82%D0%B0%20%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%B0%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%8B%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%AD%D0%BA%D1%81%D0%BC%D0%BE%20%D0%9B%D0%B5%D0%B4%D0%B5%D0%BD%D0%B5%D1%86",
     "bonus_title": "«Возвращение домой» · серия про дорогу к Новому году",
-    "bonus_url": "https://www.youtube.com/watch?v=6TzB9rpcBTo"
+    "bonus_url": "https://www.youtube.com/watch?v=6TzB9rpcBTo",
+    "read_title": "Читать бесплатный отрывок",
+    "read_url": "https://www.litres.ru/book/raznoe-4340152/tri-kota-zimnie-kanikuly-71732413/chitat-onlayn/"
   }
 ]
