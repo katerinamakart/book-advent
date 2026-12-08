@@ -38,7 +38,9 @@
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%B0%20%D0%B2%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B2%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%209785171612207",
     "read_title": "Слушать аудиосказку бесплатно",
     "read_url": "https://deti-online.com/audioskazki/uspenskiy-mp3/zima-v-prostokvashino/",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000877324/COVER/cover1__w340.jpg"
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000877324/COVER/cover1__w340.jpg",
+    "bonus_title": "Также на Wink",
+    "bonus_url": "https://wink.ru/movies/zima-v-prostokvashino-year-1984"
   },
   {
     "title": "Умка на ёлке",
@@ -53,7 +55,9 @@
     "read_url": "https://stihi.ru/2022/06/15/1118",
     "cover_url": "https://images.restream-media.net/images/c70961rir4ssllu0n740.jpg",
     "bonus_title": "Открыть на Кинопоиске",
-    "bonus_url": "https://www.kinopoisk.ru/film/1333581/"
+    "bonus_url": "https://www.kinopoisk.ru/film/1333581/",
+    "film_backup_title": "На YouTube · «Союзмультфильм»",
+    "film_backup_url": "https://www.youtube.com/watch?v=pc1RrpGbdMI"
   },
   {
     "title": "Как Гринч Рождество украл",
@@ -67,7 +71,9 @@
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%9A%D0%B0%D0%BA%20%D0%93%D1%80%D0%B8%D0%BD%D1%87%20%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D0%BB%209785389137158",
     "cover_url": "https://cdn.azbooka.ru/cv/w1100/78425ee5-3609-4c1a-be4e-5f43766ceb92.jpg",
     "read_title": "Посмотреть отрывок у издателя",
-    "read_url": "https://azbooka.ru/books/kak-grinch-rozhdestvo-ukral-qjxt"
+    "read_url": "https://azbooka.ru/books/kak-grinch-rozhdestvo-ukral-qjxt",
+    "bonus_title": "Запасная ссылка на Rutube · русский дубляж",
+    "bonus_url": "https://rutube.ru/video/c2d4eec223f5cc82b1856f23584693b9/"
   },
   {
     "title": "Снегурочка",
@@ -142,8 +148,8 @@
     "age": "6+",
     "story": "У Рудольфа нос светился красным, и другие оленята над ним смеялись. Но в сочельник поднялась такая снежная буря, что Санта не видел дороги. Тогда красный нос Рудольфа стал фонариком для всей упряжки. То, из-за чего оленёнок раньше стеснялся, помогло ему спасти праздник.",
     "question": "Что особенное в Рудольфе помогло всей упряжке?",
-    "film": "«Оленёнок Рудольф» (1998) · мультфильм по мотивам сказки Роберта Л. Мэя",
-    "film_url": "https://ok.ru/video/3503881194073",
+    "film": "«Оленёнок Рудольф» (1998) · русский перевод Юрия Живова",
+    "film_url": "https://rutube.ru/video/d46f5363bba9ec64303da97ac2cfe2c8/",
     "ozon_url": "",
     "cover_url": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781442474956/rudolph-the-red-nosed-reindeer-9781442474956_hr.jpg",
     "read_title": "Листать оригинал 1939 года (на английском)",
@@ -170,7 +176,7 @@
     "story": "Во время коронации Эльза нечаянно укрывает Эренделл снегом и уходит в горы. Анна отправляется за сестрой. По дороге к ней присоединяются Кристофф, олень Свен и снеговик Олаф, который мечтает увидеть лето.",
     "question": "Что помогает Анне не сдаваться в дороге?",
     "film": "«Холодное сердце» (2013) · первая часть · на русском",
-    "film_url": "https://rutube.ru/video/574ac445ce3a2f008b6b89b062768669/",
+    "film_url": "https://rutube.ru/video/b6ed58344567b410f48803eb57d323fa/",
     "ozon_url": "https://www.ozon.ru/search/?text=9785041679453",
     "read_title": "Читать бесплатный отрывок",
     "read_url": "https://eksmo.ru/book/kholodnoe-serdtse-graficheskiy-roman-ITD1275392/",
@@ -229,7 +235,9 @@
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%20%D0%A5%D0%B0%20%D0%A7%D0%B0%D0%BD%D0%B3%20Tahtag%20%D0%9C%D0%98%D0%A4",
     "cover_url": "https://www.mann-ivanov-ferber.ru/assets/images/covers/30/34330/1.50x-thumb.png",
     "read_title": "Читать бесплатно в «Свете»",
-    "read_url": "https://svetapp.rusneb.ru/catalog/malenkii-princ"
+    "read_url": "https://svetapp.rusneb.ru/catalog/malenkii-princ",
+    "bonus_title": "Также на КИОН · русская озвучка",
+    "bonus_url": "https://kion.ru/film/malenkij-prints"
   },
   {
     "title": "Рождественская песнь",
@@ -237,8 +245,8 @@
     "age": "6+",
     "story": "Скрудж не любит Рождество и не понимает, зачем люди делятся радостью и подарками. В праздничную ночь три духа показывают ему прошлое, настоящее и возможное будущее. Утром у него появляется шанс провести этот день совсем иначе.",
     "question": "Что помогло бы Скруджу сделать праздник добрее?",
-    "film": "«Рождественская история Микки» (1983) · короткая версия по Диккенсу, есть привидения; Disney+",
-    "film_url": "https://www.disneyplus.com/browse/entity-fbac23ec-6c2e-43f5-9250-51e64745324d",
+    "film": "«Рождественская история Микки» (1983) · русский дубляж · 26 минут; есть привидения",
+    "film_url": "https://ok.ru/videoembed/2422805826262",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171511814",
     "read_title": "Читать бесплатно",
     "read_url": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%81%D0%BD%D1%8C_%D0%B2_%D0%BF%D1%80%D0%BE%D0%B7%D0%B5_(%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81;_%D0%9F%D1%83%D1%88%D0%B5%D1%88%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2)",
@@ -251,7 +259,7 @@
     "story": "Ребята ждут новогоднюю ёлку, а снеговик отправляется за помощью к Деду Морозу.",
     "question": "Кто поможет снеговику?",
     "film": "«Снеговик-почтовик» (1955)",
-    "film_url": "https://wink.ru/movies/snegovik-pochtovik-year-1955",
+    "film_url": "https://rutube.ru/video/56fda13c0191b53b3c4e5f24bd7e27bc/",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171176280",
     "read_title": "Читать сказку с иллюстрациями",
     "read_url": "https://nukadeti.ru/skazki/vladimir-suteev-jolka",
@@ -274,7 +282,9 @@
     "bonus_book_url": "https://www.ozon.ru/search/?text=9785171630874",
     "read_title": "Слушать аудиосказку бесплатно",
     "read_url": "https://deti-online.com/audioskazki/skazki-suteeva-mp3/meshok-yablok/",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000890086/COVER/cover1__w340.jpg"
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000890086/COVER/cover1__w340.jpg",
+    "film_backup_title": "«Мешок яблок» на YouTube · запасная ссылка",
+    "film_backup_url": "https://www.youtube.com/watch?v=rgSNmapyrHw"
   },
   {
     "title": "Ночь перед Рождеством",
@@ -283,14 +293,16 @@
     "story": "Перед Рождеством над Диканькой исчезает месяц, а Оксана просит кузнеца Вакулу принести ей черевички, какие носит сама царица. Вакула не отступает и отправляется в Петербург необычным способом: верхом на чёрте.",
     "question": "Чем Вакула удивил Оксану?",
     "film": "«Вечера на хуторе близ Диканьки» (1961) · фильм-сказка Александра Роу",
-    "film_url": "https://www.youtube.com/watch?v=YrsqKUD3Be8",
+    "film_url": "https://rutube.ru/video/3203985926beb304a01b6781c77d78fe/",
     "film_kind": "film",
     "ozon_url": "https://www.ozon.ru/search/?text=9785389229358",
     "bonus_title": "Рисованная версия: «Ночь перед Рождеством» (1951)",
-    "bonus_url": "https://www.ivi.tv/watch/3262",
+    "bonus_url": "https://rutube.ru/video/ef25589b202f0f27638d49639a67491b/",
     "read_title": "Читать бесплатно",
     "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)",
-    "cover_url": "https://cdn.azbooka.ru/cv/w1100/ff6c3f2d-007d-4146-9d61-44a7c6c110d8.jpg"
+    "cover_url": "https://cdn.azbooka.ru/cv/w1100/ff6c3f2d-007d-4146-9d61-44a7c6c110d8.jpg",
+    "film_backup_title": "На YouTube · Киностудия им. М. Горького",
+    "film_backup_url": "https://www.youtube.com/watch?v=YrsqKUD3Be8"
   },
   {
     "title": "Золушка · «Жемчужные сказки»",
@@ -304,7 +316,9 @@
     "ozon_url": "https://www.ozon.ru/search/?text=9785171500689",
     "read_title": "Читать бесплатный отрывок",
     "read_url": "https://books.yandex.ru/books/zhemchuzhnye-skazki-z6IdQvgh/read-online",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000866386/COVER/cover1__w340.jpg"
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000866386/COVER/cover1__w340.jpg",
+    "bonus_title": "На ОК Видео · русский дубляж",
+    "bonus_url": "https://ok.ru/videoembed/1033593491890"
   },
   {
     "title": "Дед Мороз и лето",
@@ -317,7 +331,9 @@
     "ozon_url": "https://www.ozon.ru/search/?text=9785171830755",
     "read_title": "Слушать аудиосказку бесплатно",
     "read_url": "https://staroeradio.ru/audio/3181",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000896277/COVER/cover1__w340.jpg"
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000896277/COVER/cover1__w340.jpg",
+    "bonus_title": "На YouTube · «Союзмультфильм»",
+    "bonus_url": "https://www.youtube.com/watch?v=p_zql2gYbCM"
   },
   {
     "title": "Три кота. Зимние каникулы",
@@ -332,6 +348,8 @@
     "bonus_url": "https://www.youtube.com/watch?v=6TzB9rpcBTo",
     "read_title": "Читать бесплатный отрывок",
     "read_url": "https://www.litres.ru/book/raznoe-4340152/tri-kota-zimnie-kanikuly-71732413/chitat-onlayn/",
-    "cover_url": "https://cdn.eksmo.ru/v2/ITDA00000000054815/COVER/cover__w820.jpg"
+    "cover_url": "https://cdn.eksmo.ru/v2/ITDA00000000054815/COVER/cover__w820.jpg",
+    "film_backup_title": "Также на Иви · на русском",
+    "film_backup_url": "https://www.ivi.tv/watch/tri-kota-zimnie-kanikulyi"
   }
 ]
