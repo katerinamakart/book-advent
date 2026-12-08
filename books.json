@@ -174,17 +174,20 @@
     "cover_url": "https://cdn.eksmo.ru/v2/ITD000000001275392/COVER/cover1__w820.jpg"
   },
   {
-    "title": "Умка. Сказка с песенкой",
-    "author": "Юрий Яковлев",
-    "age": "3+",
-    "story": "Белый медвежонок Умка живёт с мамой среди снегов и льдин. Однажды он знакомится с мальчиком. У них разные дома и привычки, но они быстро находят общий язык.",
-    "question": "Как бы ты познакомился с Умкой?",
-    "film": "«Умка» (1969)",
-    "film_url": "https://rutube.ru/video/69dceb25567bbc920e272c2cc85fbeb0/",
-    "ozon_url": "https://www.ozon.ru/search/?text=9785171546724",
-    "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://staroeradio.ru/audio/19707",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000871149/COVER/cover1__w340.jpg"
+    "title": "Волшебный портрет",
+    "author": "Киносказка по мотивам русского и китайского фольклора",
+    "age": "6+",
+    "story": "В канун Рождества Ивану попадается необычный портрет. На нём изображена девушка по имени Сяо Цин, и однажды она оживает прямо на картине. Но портрет похищает колдун. Чтобы найти Сяо Цин, Иван отправляется в далёкий Китай.",
+    "question": "Что бы ты сделал, если бы портрет вдруг заговорил?",
+    "film": "«Волшебный портрет» (1997) · фильм-сказка Геннадия Васильева · 6+",
+    "film_kind": "film",
+    "film_url": "https://wink.ru/movies/volshebnyy-portret-year-1997",
+    "ozon_url": "",
+    "cover_url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-ott/2439731/2a000001985463eb32326d43dc677e7323dc/300x450",
+    "read_title": "О киносказке в Третьяковке",
+    "read_url": "https://www.tretyakovgallery.ru/cinema/o/volshebnyy-portret/",
+    "bonus_title": "Также на Кинопоиске",
+    "bonus_url": "https://www.kinopoisk.ru/film/41439/"
   },
   {
     "title": "Снежная королева",
@@ -307,8 +310,6 @@
     "film": "«Дед Мороз и лето» (1969)",
     "film_url": "https://www.culture.ru/live/movies/8219/ded-moroz-i-leto",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171830755",
-    "bonus_title": "Ещё одна киносказка: «Волшебный портрет» (1997)",
-    "bonus_url": "https://movix.ru/movies/volshebnyj-portret-1997-5987993",
     "read_title": "Слушать аудиосказку бесплатно",
     "read_url": "https://staroeradio.ru/audio/3181",
     "cover_url": "https://cdn.ast.ru/v2/ASE000000000896277/COVER/cover1__w340.jpg"
