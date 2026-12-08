@@ -253,9 +253,11 @@
     "film": "«Снеговик-почтовик» (1955)",
     "film_url": "https://wink.ru/movies/snegovik-pochtovik-year-1955",
     "ozon_url": "https://www.ozon.ru/search/?text=9785171176280",
-    "read_title": "Слушать аудиосказку бесплатно",
-    "read_url": "https://audioskazki-online.ru/russkie-audioskazki/suteev-vladimir/jolka",
-    "cover_url": "https://cdn.ast.ru/v2/ASE000000000846019/COVER/cover1__w340.jpg"
+    "read_title": "Читать сказку с иллюстрациями",
+    "read_url": "https://nukadeti.ru/skazki/vladimir-suteev-jolka",
+    "cover_url": "https://cdn.ast.ru/v2/ASE000000000846019/COVER/cover1__w340.jpg",
+    "read_backup_title": "Слушать аудиосказку бесплатно",
+    "read_backup_url": "https://audioskazki-online.ru/russkie-audioskazki/suteev-vladimir/jolka"
   },
   {
     "title": "Мешок яблок",
