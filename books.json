@@ -8,7 +8,9 @@
     "film": "«Щелкунчик» (1973), «Союзмультфильм» · 25 минут",
     "film_url": "https://rutube.ru/video/1191c8da9d3dd1943458cd7109d61556/",
     "ozon_url": "https://www.ozon.ru/product/shchelkunchik-i-myshinyy-korol-novogodnyaya-skazka-multfilm-gofman-ernst-teodor-amadey-1695243527/?at=1nqs1-cVHaFJcxFfgEtvzncx843FwMps",
-    "cover_url": "https://cdn.azbooka.ru/cv/w1100/1b4744c4-0df8-4969-bcde-9362339d0af4.jpg"
+    "cover_url": "https://cdn.azbooka.ru/cv/w1100/1b4744c4-0df8-4969-bcde-9362339d0af4.jpg",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%A9%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA_%D0%B8_%D0%9C%D1%8B%D1%88%D0%B8%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8C_(%D0%93%D0%BE%D1%84%D0%BC%D0%B0%D0%BD;_%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)"
   },
   {
     "title": "Серебряное копытце",
@@ -30,7 +32,9 @@
     "question": "Кого бы ты пустил в домик?",
     "film": "«Рукавичка» (1996)",
     "film_url": "https://rutube.ru/video/5d4e28663d99f8e00b87f7cdce736ea1/",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A0%D1%83%D0%BA%D0%B0%D0%B2%D0%B8%D1%87%D0%BA%D0%B0%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A0%D1%83%D0%BA%D0%B0%D0%B2%D0%B8%D1%87%D0%BA%D0%B0%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://deti-online.com/skazki/skazki-narodov-mira/rukavichka/"
   },
   {
     "title": "Жил-был пёс",
@@ -40,7 +44,9 @@
     "question": "Как пёс отблагодарил волка?",
     "film": "«Жил-был пёс» (1982), «Союзмультфильм»",
     "film_url": "https://www.culture.ru/live/movies/8184/zhil-byl-pes",
-    "ozon_url": "https://www.ozon.ru/search/?text=9789664443637"
+    "ozon_url": "https://www.ozon.ru/search/?text=9789664443637",
+    "read_title": "Читать сказку «Сирко» бесплатно",
+    "read_url": "https://likhtaryk.com/ru/skazki/sirko/"
   },
   {
     "title": "Снеговик",
@@ -60,7 +66,9 @@
     "question": "Что любит Снегурочка?",
     "film": "«Снегурка» (1969)",
     "film_url": "https://wink.ru/movies/snegurka-year-1969",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A1%D0%BD%D0%B5%D0%B3%D1%83%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A1%D0%BD%D0%B5%D0%B3%D1%83%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://skazki.irlc.msu.ru/russkie-narodnyie-skazki/snegurochka"
   },
   {
     "title": "Дед Мороз и Серый Волк",
@@ -81,7 +89,9 @@
     "film": "«Морозко» (1964) · фильм-сказка Александра Роу",
     "film_url": "https://www.culture.ru/live/movies/784/morozko",
     "film_kind": "film",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%90%D0%A1%D0%A2"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0%20%D0%90%D0%A1%D0%A2",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_(%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2)/%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BA%D0%BE"
   },
   {
     "title": "Зима в Простоквашино",
@@ -111,7 +121,9 @@
     "question": "Как согреть лесных зверей?",
     "film": "«Зимовье зверей» (1981)",
     "film_url": "https://ok.ru/video/3087321008695",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D1%8C%D0%B5%20%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B8_(%D0%90%D1%84%D0%B0%D0%BD%D0%B0%D1%81%D1%8C%D0%B5%D0%B2)/%D0%97%D0%B8%D0%BC%D0%BE%D0%B2%D1%8C%D0%B5_%D0%B7%D0%B2%D0%B5%D1%80%D0%B5%D0%B9"
   },
   {
     "title": "Когда зажигаются ёлки",
@@ -151,7 +163,9 @@
     "question": "Что помогает Герде не сдаваться?",
     "film": "«Снежная королева» (1957) · для семейного просмотра",
     "film_url": "https://www.culture.ru/live/movies/759/snezhnaya-koroleva",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%20%D0%A5%D0%B0%D0%BD%D1%81%20%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%B5%D0%BD"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%20%D0%A5%D0%B0%D0%BD%D1%81%20%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B0%D0%BD%20%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%B5%D0%BD",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0_(%D0%90%D0%BD%D0%B4%D0%B5%D1%80%D1%81%D0%B5%D0%BD;_%D0%93%D0%B0%D0%BD%D0%B7%D0%B5%D0%BD)/%D0%A1%D0%A1_1889_(%D0%92%D0%A2:%D0%81)"
   },
   {
     "title": "Двенадцать месяцев",
@@ -172,7 +186,9 @@
     "film": "«Маленький принц» (2015) · по книге, с новой историей о девочке; 6+",
     "film_url": "https://wink.ru/movies/malenkiy-prints-year-2015",
     "ozon_url": "https://www.ozon.ru/search/?text=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%20%D0%A5%D0%B0%20%D0%A7%D0%B0%D0%BD%D0%B3%20Tahtag%20%D0%9C%D0%98%D0%A4",
-    "cover_url": "https://www.mann-ivanov-ferber.ru/assets/images/covers/30/34330/1.50x-thumb.png"
+    "cover_url": "https://www.mann-ivanov-ferber.ru/assets/images/covers/30/34330/1.50x-thumb.png",
+    "read_title": "Читать бесплатно в «Свете»",
+    "read_url": "https://svetapp.rusneb.ru/catalog/malenkii-princ"
   },
   {
     "title": "Рождественская песнь",
@@ -182,7 +198,9 @@
     "question": "Что помогло бы Скруджу сделать праздник добрее?",
     "film": "«Рождественская история Микки» (1983) · короткая версия по Диккенсу, есть привидения; Disney+",
     "film_url": "https://www.disneyplus.com/browse/entity-fbac23ec-6c2e-43f5-9250-51e64745324d",
-    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%81%D0%BD%D1%8C%20%D0%A7%D0%B0%D1%80%D0%BB%D1%8C%D0%B7%20%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81%20%D0%AF%D0%BA%D0%BE%D0%BF%D0%BE%20%D0%91%D1%80%D1%83%D0%BD%D0%BE"
+    "ozon_url": "https://www.ozon.ru/search/?text=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BF%D0%B5%D1%81%D0%BD%D1%8C%20%D0%A7%D0%B0%D1%80%D0%BB%D1%8C%D0%B7%20%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81%20%D0%AF%D0%BA%D0%BE%D0%BF%D0%BE%20%D0%91%D1%80%D1%83%D0%BD%D0%BE",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%81%D0%BD%D1%8C_%D0%B2_%D0%BF%D1%80%D0%BE%D0%B7%D0%B5_(%D0%94%D0%B8%D0%BA%D0%BA%D0%B5%D0%BD%D1%81;_%D0%9F%D1%83%D1%88%D0%B5%D1%88%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2)"
   },
   {
     "title": "Ёлка",
@@ -219,7 +237,9 @@
     "film_kind": "film",
     "ozon_url": "https://www.ozon.ru/search/?text=9785041795764",
     "bonus_title": "Рисованная версия: «Ночь перед Рождеством» (1951)",
-    "bonus_url": "https://www.ivi.tv/watch/3262"
+    "bonus_url": "https://www.ivi.tv/watch/3262",
+    "read_title": "Читать бесплатно",
+    "read_url": "https://ru.wikisource.org/wiki/%D0%9D%D0%BE%D1%87%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%BC_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)"
   },
   {
     "title": "Золушка · «Жемчужные сказки»",
