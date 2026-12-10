@@ -183,20 +183,17 @@
     "cover_url": "https://cdn.eksmo.ru/v2/ITD000000001275392/COVER/cover1__w820.jpg"
   },
   {
-    "title": "Волшебный портрет",
-    "author": "Киносказка по мотивам русского и китайского фольклора",
-    "age": "6+",
-    "story": "В канун Рождества Ивану попадается необычный портрет. На нём изображена девушка по имени Сяо Цин, и однажды она оживает прямо на картине. Но портрет похищает колдун. Чтобы найти Сяо Цин, Иван отправляется в далёкий Китай.",
-    "question": "Что бы ты сделал, если бы портрет вдруг заговорил?",
-    "film": "«Волшебный портрет» (1997) · фильм-сказка Геннадия Васильева · 6+",
-    "film_kind": "film",
-    "film_url": "https://wink.ru/movies/volshebnyy-portret-year-1997",
-    "ozon_url": "",
-    "cover_url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-ott/2439731/2a000001985463eb32326d43dc677e7323dc/300x450",
-    "read_title": "Похожая сказка: «Волшебная картина»",
-    "read_url": "https://nukadeti.ru/skazki/volshebnaya-kartina",
-    "bonus_title": "Также на Кинопоиске",
-    "bonus_url": "https://www.kinopoisk.ru/film/41439/"
+    "title": "Винни Пух: Рождественский Пух",
+    "author": "Disney · по мотивам книг А. А. Милна",
+    "age": "0+",
+    "story": "В заснеженном лесу Винни Пух и друзья пишут письмо Санте. Но ветер уносит его, и Пух отправляется вдогонку: ему хочется, чтобы никто не остался без подарка. А к Новому году друзья решают измениться, чтобы порадовать Кролика. Вскоре они понимают: для хорошего праздника не нужно становиться кем-то другим. Главное, что они вместе.",
+    "question": "Что бы ты пожелал друзьям на Новый год?",
+    "film": "«Винни Пух: Рождественский Пух» (2002) · Disney · 64 минуты",
+    "film_url": "https://rutube.ru/video/e0cdbf569e3277118a8a41ee1386c569/",
+    "cover_url": "https://lumiere-a.akamaihd.net/v1/images/p_winniethepoohaverymerrypoohyear_20471_0e0bfb01.jpeg",
+    "illustration_kind": "film",
+    "film_backup_url": "https://rutube.ru/video/1fc25cf92d22dd4fd92cbb63c60eab1e/",
+    "film_backup_title": "Твоя ссылка на RUTUBE (доступ зависит от региона)"
   },
   {
     "title": "Снежная королева",
